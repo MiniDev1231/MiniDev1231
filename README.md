@@ -1,4 +1,4 @@
-![MiniDev1231 — Puerto Rico · Code and 3D printing](./terminal.svg)
+![MiniDev1231 — Code and 3D printing](./terminal.svg)
 
 I run a little Ubuntu server and like to mix coding with 3D printing.
 

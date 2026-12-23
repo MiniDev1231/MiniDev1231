@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-labelledby="t">
-<title id="t">MiniDev1231 — a blue terminal bot above the rooftops of Puerto Rico</title>
+<title id="t">MiniDev1231 — a blue terminal bot above the rooftops</title>
 <style>
 @keyframes hover{50%{transform:translateY(-9px)}}
 @keyframes blink{50%{opacity:0}}
@@ -427,7 +427,7 @@
 <g transform="translate(464 106) scale(8)"><path transform="translate(0 .6)" fill="#2441bf" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM3 3h1v1h-1zM2 4h1v1h-1zM1 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1z"/><path fill="#83bbff" d="M1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM3 3h1v1h-1zM2 4h1v1h-1zM1 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1z"/></g>
 <g transform="translate(512 106) scale(8)"><path transform="translate(0 .6)" fill="#2441bf" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1z"/><path fill="#83bbff" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 1h1v1h-1zM4 2h1v1h-1zM1 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 4h1v1h-1zM4 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1z"/></g>
 <g transform="translate(560 106) scale(8)"><path transform="translate(0 .6)" fill="#2441bf" d="M2 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM2 3h1v1h-1zM2 4h1v1h-1zM2 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1z"/><path fill="#83bbff" d="M2 0h1v1h-1zM1 1h1v1h-1zM2 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM2 3h1v1h-1zM2 4h1v1h-1zM2 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1z"/></g>
-<text x="79" y="204" font-family="monospace" font-size="21" fill="#bed5ff">Puerto Rico  /  code + 3D printing</text>
+<text x="79" y="204" font-family="monospace" font-size="21" fill="#bed5ff">code + 3D printing</text>
 <g transform="translate(704 32) scale(5)">
 <g class="bot">
 <path fill="#174aff" d="M16 13V8h2V6h7V3h2v5h-7v2h-2v3z"/>
