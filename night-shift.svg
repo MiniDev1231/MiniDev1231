@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" width="960" height="280" role="img" aria-labelledby="title desc">
+<title id="title">MiniDev1231 · Night shift</title>
+<desc id="desc">A cat watches a shooting star over a violet city at dusk.</desc>
+<!-- AI-assisted SVG by MiniDev1231. Save as night-shift.svg and embed with ![Night shift](./night-shift.svg). Edit the two text elements below. -->
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101231"/><stop offset=".56" stop-color="#553786"/><stop offset="1" stop-color="#ff846f"/></linearGradient>
+  <pattern id="lit" width="24" height="32" patternUnits="userSpaceOnUse"><path fill="#ffc282" d="M3 3h5v7H3zm12 16h5v7h-5z"/></pattern>
+  <path id="city" d="M0 251V220H92V246H180V228H215V249H320V215H354V235H412V196H450V225H477V170H515V230H559V194H606V148H647V208H688V221H808V164H853V213H895V138H942V213H960V280H0Z"/>
+  <style>
+    @keyframes shoot{0%,65%{opacity:0;transform:translate(0,0)}68%{opacity:1}80%,100%{opacity:0;transform:translate(-240px,96px)}}
+    @keyframes glow{50%{opacity:.24}}
+    @media (prefers-reduced-motion:no-preference){#meteor{animation:shoot 7s linear infinite}#stars{animation:glow 4s ease-in-out infinite}}
+  </style>
+</defs>
+<rect width="960" height="280" rx="20" fill="url(#sky)"/>
+<circle cx="754" cy="107" r="94" fill="#ffaf9b" opacity=".1"/>
+<circle cx="754" cy="107" r="78" fill="#ffb7a4" opacity=".18"/>
+<circle cx="754" cy="107" r="64" fill="#ffe3b8"/>
+<path id="stars" fill="#ffeace" d="M87 38h3v3h-3zM383 50h3v3h-3zM596 84h4v4h-4zM859 27h3v3h-3zM275 63h2v2h-2zM510 26h2v2h-2zM881 95h2v2h-2zM665 37h2v2h-2zM469 127h3v3h-3z"/>
+<path stroke="#fff4d3" stroke-width="2" d="M540 77h14m-7-7v14M901 57h12m-6-6v12M183 43h8m-4-4v8"/>
+<path id="meteor" opacity="0" stroke="#fff6d5" stroke-width="2" d="M659 22l-70 28"/>
+<g fill="#fff5dd" font-family="monospace"><text x="58" y="131" font-size="56" font-weight="bold">MiniDev1231</text><text x="62" y="167" font-size="16" letter-spacing="5">NIGHT SHIFT</text></g>
+<path fill="#40305d" d="M0 206l115 12 72-20 93 22 120-30 84 15 84-59 47 24 63-28 67 32 136-55 79 46v95H0Z"/>
+<use href="#city" fill="#241e44"/>
+<use href="#city" fill="url(#lit)" opacity=".65"/>
+<g fill="#0e1028">
+  <path d="M0 254h320v-9h208v-12h103v-22h246v21h83v48H0Z"/>
+  <path d="M714 212q-5-28 15-59-14-10-10-26l-1-21 16 12q12-4 23 0l14-13-1 23q3 16-10 25 16 32 13 59Z"/>
+  <path d="M756 205c35 15 60-4 48-22s-22 3-10 5" fill="none" stroke="#0e1028" stroke-width="9" stroke-linecap="round"/>
+</g>
+<path d="M636 214h235" stroke="#f29d85" stroke-width="2"/>
+</svg>
